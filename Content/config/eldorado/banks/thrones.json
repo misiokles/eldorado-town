@@ -38,9 +38,15 @@
 
 					"rarity"	: 100
 				},
-				"levels": [
+				"onGuardedMessage" : 32,
+				"onVisitedMessage" : 33,
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"guardsLayout" : "creatureBankNarrow",
+				"rewards": [
 					{
-						"chance": 30,
+						"message" : 34,
+						"appearChance":  { "min" : 0, "max" : 30 },
 						"guards": [
 							{ "amount": 5, "type": "ffcerberygold" },
 							{ "amount": 5, "type": "ffhelena2" },
@@ -48,18 +54,15 @@
 							{ "amount": 5, "type": "ffnixwarriorgold" },
 							{ "amount": 5, "type": "ffgoldsatanist" }
 						],
-						"combat_value": 50,
-						"reward" : {
-							"value": 7000,
-							"resources":
-							{
-								"gold" : 10000
-							},
-							"artifacts": [ { "class" : "MINOR" },  { "class" : "MAJOR" }]
-						}
+						"resources":
+						{
+							"gold" : 10000
+						},
+						"artifacts": [ { "class" : "MINOR" },  { "class" : "MAJOR" }]
 					},
 					{
-						"chance": 30,
+						"message" : 34,
+						"appearChance":  { "min" : 30, "max" : 60 },
 						"guards": [
 							{ "amount": 10, "type": "ffcerberygold" },
 							{ "amount": 10, "type": "ffhelena2" },
@@ -67,18 +70,15 @@
 							{ "amount": 10, "type": "ffnixwarriorgold" },
 							{ "amount": 10, "type": "ffgoldsatanist" }
 						],
-						"combat_value": 100,
-						"reward" : {
-							"value": 12000,
-							"resources":
-							{
-								"gold" : 15000
-							},
-							"artifacts": [ { "class" : "MAJOR" },  { "class" : "RELIC" }]
-						}
+						"resources":
+						{
+							"gold" : 15000
+						},
+						"artifacts": [ { "class" : "MAJOR" },  { "class" : "RELIC" }]
 					},
 					{
-						"chance": 30,
+						"message" : 34,
+						"appearChance":  { "min" : 60, "max" : 90 },
 						"guards": [
 							{ "amount": 15, "type": "ffcerberygold" },
 							{ "amount": 15, "type": "ffhelena2" },
@@ -86,18 +86,15 @@
 							{ "amount": 15, "type": "ffnixwarriorgold" },
 							{ "amount": 15, "type": "ffgoldsatanist" }
 						],
-						"combat_value": 150,
-						"reward" : {
-							"value": 30000,
-							"resources":
-							{
-								"gold" : 20000
-							},
-							"artifacts": [ { "class" : "MAJOR" }, { "class" : "MAJOR" },  { "class" : "RELIC" }]
-						}
+						"resources":
+						{
+							"gold" : 20000
+						},
+						"artifacts": [ { "class" : "MAJOR" }, { "class" : "MAJOR" },  { "class" : "RELIC" }]
 					},
 					{
-						"chance": 10,
+						"message" : 34,
+						"appearChance":  { "min" : 90, "max" : 100 },
 						"guards": [
 							{ "amount": 20, "type": "ffcerberygold" },
 							{ "amount": 20, "type": "ffhelena2" },
@@ -105,15 +102,11 @@
 							{ "amount": 20, "type": "ffnixwarriorgold" },
 							{ "amount": 20, "type": "ffgoldsatanist" }
 						],
-						"combat_value": 200,
-						"reward" : {
-							"value": 50000,
-							"resources":
-							{
-								"gold" : 25000
-							},
-							"artifacts": [ { "class" : "MAJOR" }, { "class" : "RELIC" },  { "class" : "RELIC" }]
-						}
+						"resources":
+						{
+							"gold" : 25000
+						},
+						"artifacts": [ { "class" : "MAJOR" }, { "class" : "RELIC" },  { "class" : "RELIC" }]
 					}
 				]
 

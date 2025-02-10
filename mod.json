@@ -2,7 +2,7 @@
 	"name" : "Eldorado",
 	"description" : "Eldorado Town",
 	"author": "Planetavril and kdmcser",
-	"version" : "0.6",
+	"version" : "0.7",
 	"contact": "",
 	"modType" : "Town",
 	"changelog" :
@@ -12,7 +12,8 @@
 		"0.3" : ["Rebalanced"],
 		"0.4" : ["Graphics fix"],
 		"0.5" : ["Special building fix, change some creatures ability"],
-		"0.6" : ["Update for vcmi-1.6"]
+		"0.6" : ["Update for vcmi-1.6"],
+		"0.7" : ["Some fixes"]
     },
 	"chinese" : {
 		"name" : "黄金城",
