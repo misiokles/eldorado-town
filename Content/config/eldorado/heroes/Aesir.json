@@ -1,25 +1,33 @@
 {
-	"gmAesir" :
-	{
+	"gmAesir" : {
 		"class" : "goldmen",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "eldorado/heroes/aesir/spec-small.bmp",
 			"specialtyLarge" : "eldorado/heroes/aesir/spec-large.bmp",
 			"large" : "eldorado/heroes/aesir/portrait-large.bmp",
 			"small" : "eldorado/heroes/aesir/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "ffnymphgirl", "min" : 20, "max" : 30 },
-			{ "creature" : "ffheavenlypegasus", "min" :  4, "max" :  7 },
-			{ "creature" : "plcerberus", "min" :  3, "max" :  4 }
+		"army" : [
+			{
+				"creature" : "ffnymphgirl",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "ffheavenlypegasus",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plcerberus",
+				"min" : 3,
+				"max" : 4
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "waterMagic"
@@ -27,21 +35,18 @@
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Aesir",
 			"biography" : "",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "Spell Bonus: Haste can cast the Haste spell with increased effectiveness",
 				"tooltip" : "Spell Bonus: Haste",
 				"name" : "Haste"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"haste"
 		],
 		"specialty" : {

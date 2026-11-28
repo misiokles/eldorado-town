@@ -1,25 +1,33 @@
 {
-	"gwCastalia" :
-	{
+	"gwCastalia" : {
 		"class" : "goldwoman",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "eldorado/heroes/castalia/spec-small.bmp",
 			"specialtyLarge" : "eldorado/heroes/castalia/spec-large.bmp",
 			"large" : "eldorado/heroes/castalia/portrait-large.bmp",
 			"small" : "eldorado/heroes/castalia/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "ffnymphgirl", "min" : 20, "max" : 30 },
-			{ "creature" : "ffheavenlypegasus", "min" :  4, "max" :  7 },
-			{ "creature" : "plcerberus", "min" :  3, "max" :  4 }
+		"army" : [
+			{
+				"creature" : "ffnymphgirl",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "ffheavenlypegasus",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plcerberus",
+				"min" : 3,
+				"max" : 4
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "airMagic"
@@ -27,23 +35,20 @@
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Castalia",
 			"biography" : "",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "{Stone Skin}\r\n\r\nCan cast Stone Skin spell with increased effectiveness.",
 				"tooltip" : "Spell Bonus: Stone skin",
 				"name" : "Stone Skin"
 			}
 		},
-		"spellbook" :
-		[
-			"stoneSkin"		
-                ],
+		"spellbook" : [
+			"stoneSkin"
+		],
 		"specialty" : {
 			"bonuses" : {
 				"stoneSkin" : {
@@ -56,5 +61,3 @@
 		}
 	}
 }
-
-

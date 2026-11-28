@@ -1,25 +1,20 @@
 {
-	"ffgigantblackdragongold":
-	{
-		"name" :
-		{
+	"ffgigantblackdragongold" : {
+		"name" : {
 			"plural" : "Gigant BlackGold Dragons",
 			"singular" : "Gigant BlackGold Dragon"
 		},
-		"advMapAmount" :
-		{
-
-			 "max" : 12,
-			 "min" : 6
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 6
 		},
-        "faction" : "eldorado",
+		"faction" : "eldorado",
 		"level" : 7,
 		"attack" : 28,
 		"defense" : 28,
-		"damage" :
-		{
-			 "min" : 30,
-			 "max" : 40
+		"damage" : {
+			"min" : 30,
+			"max" : 40
 		},
 		"growth" : 1,
 		"hitPoints" : 300,
@@ -27,217 +22,278 @@
 		"fightValue" : 5560,
 		"aiValue" : 7500,
 		"doubleWide" : true,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 5000,
 			"gems" : 2
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "eldorado/creatures/battle/gigantdragonblackandgold.def",
 			"map" : "eldorado/creatures/map/gigantdragonblackandgold.def",
 			"iconSmall" : "eldorado/creatures/iconsSmall/gigantdragonblackandgold.bmp",
 			"iconLarge" : "eldorado/creatures/iconsBig/gigantdragonblackandgold.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1.5,
 				"attack" : 1,
 				"idle" : 5
 			}
 		},
-		"sound" :
-		{
-			"attack": "RUSTATTK.wav",
-			"defend": "RUSTDFND.wav",
-			"killed": "RUSTKILL.wav",
-			"move": "RUSTMOVE.wav",
-			"wince": "RUSTWNCE.wav"
+		"sound" : {
+			"attack" : "RUSTATTK.wav",
+			"defend" : "RUSTDFND.wav",
+			"killed" : "RUSTKILL.wav",
+			"move" : "RUSTMOVE.wav",
+			"wince" : "RUSTWNCE.wav"
 		},
-		"abilities":
-		{
-            "teleports" :
-			{
-
-		        "type" : "FLYING",
-		        "subtype" : "movementTeleporting"
+		"abilities" : {
+			"teleports" : {
+				"type" : "FLYING",
+				"subtype" : "movementTeleporting"
 			},
-            "immuneToMind" : 
-			{
+			"immuneToMind" : {
 				"type" : "MIND_IMMUNITY"
 			},
-            "spellImmunity" :
-			{
+			"spellImmunity" : {
 				"type" : "LEVEL_SPELL_IMMUNITY",
 				"val" : 3
 			},
-            "regenerate" : 
-			{
+			"regenerate" : {
 				"type" : "HP_REGENERATION",
 				"val" : 50
 			},
-            "deathCloud" :
-			{
+			"deathCloud" : {
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "spell.deathCloud"
 			},
-			"dragon" :
-			{
+			"dragon" : {
 				"type" : "DRAGON_NATURE"
 			},
-			"mirror" :
-			{
+			"mirror" : {
 				"type" : "MAGIC_MIRROR",
 				"val" : 20
 			},
-			"casts" :
-			{
+			"casts" : {
 				"type" : "CASTS",
 				"val" : 5
 			},
-			"spellpower" :
-			{
+			"spellpower" : {
 				"type" : "CREATURE_SPELL_POWER",
 				"val" : 200
 			},
-			"castsMagicArrow" :
-			{
+			"castsMagicArrow" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.magicArrow",
 				"addInfo" : 22,
 				"val" : 2
 			},
-			"castsIceBolt" :
-			{
+			"castsIceBolt" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.iceBolt",
 				"addInfo" : 22,
 				"val" : 2
 			},
-			"castsLightningBolt" :
-			{
+			"castsLightningBolt" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.lightningBolt",
 				"addInfo" : 22,
 				"val" : 2
 			},
-			"castsChainLightning" :
-			{
+			"castsChainLightning" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.chainLightning",
 				"addInfo" : 5,
 				"val" : 2
 			},
-			"castsFrostRing" :
-			{
+			"castsFrostRing" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.frostRing",
 				"addInfo" : 10,
 				"val" : 2
 			},
-			"castsFireball" :
-			{
+			"castsFireball" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.fireball",
 				"addInfo" : 21,
 				"val" : 2
 			},
-			"castsInferno" :
-			{
+			"castsInferno" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.inferno",
 				"addInfo" : 5,
 				"val" : 2
 			},
-			"castsMeteorShower" :
-			{
+			"castsMeteorShower" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.meteorShower",
 				"addInfo" : 5,
 				"val" : 2
 			},
-		    "twohexattackbreath" :
-			{
+			"twohexattackbreath" : {
 				"type" : "TWO_HEX_ATTACK_BREATH"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-
-				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMax"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMin"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [0, 0, 0, 1, 1, 1, 2, 2, 2, 2]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "ADDITIONAL_ATTACK"
 				},
-				"values" : [0, 0, 0, 0, 1, 1, 1, 1, 1, 1]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			},
 			{
-				"bonus" :
-				{
-					"type" : "SPELL_IMMUNITY", 
-					"subtype" : "spell.dispelHelpful", 
+				"bonus" : {
+					"type" : "SPELL_IMMUNITY",
+					"subtype" : "spell.dispelHelpful"
 				},
-				"values" : [0, 0, 0, 0, 1, 1, 1, 1, 1, 1]			
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "spell.dispelHelpful", 
+					"subtype" : "spell.dispelHelpful",
 					"addInfo" : 100
 				},
-				"values" : [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]			
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			}
-		]	
+		]
 	}
 }
-
-

@@ -1,25 +1,33 @@
 {
-	"gwValentine" :
-	{
+	"gwValentine" : {
 		"class" : "goldwoman",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "eldorado/heroes/valentine/spec-small.bmp",
 			"specialtyLarge" : "eldorado/heroes/valentine/spec-large.bmp",
 			"large" : "eldorado/heroes/valentine/portrait-large.bmp",
 			"small" : "eldorado/heroes/valentine/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "ffnymphgirl", "min" : 20, "max" : 30 },
-			{ "creature" : "ffheavenlypegasus", "min" :  4, "max" :  7 },
-			{ "creature" : "plcerberus", "min" :  3, "max" :  4 }
+		"army" : [
+			{
+				"creature" : "ffnymphgirl",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "ffheavenlypegasus",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plcerberus",
+				"min" : 3,
+				"max" : 4
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "armorer"
@@ -27,14 +35,12 @@
 			{
 				"level" : "basic",
 				"skill" : "tactics"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Valentine",
 			"biography" : "undetermined.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Armorer}\r\n\r\nReceives a 5% per level bonus to Armorer skill.",
 				"tooltip" : "Secondary Skill Bonus: Armorer",
 				"name" : "Armorer"
@@ -51,6 +57,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}		
+		}
 	}
 }

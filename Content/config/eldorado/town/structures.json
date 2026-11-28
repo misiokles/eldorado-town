@@ -1,49 +1,304 @@
 {
-	"eldorado" :
-	{
-		"town" :
-		{
-			"structures" :
-			{
-				"extraAnimation": { "animation" : "eldorado/town-screen/buildings/TBCSEXT2.def", "x" : 46,  "y" : 119 },
-				"mageGuild1":     { "animation" : "eldorado/town-screen/buildings/TBCSMAGE.def", "x" : 707, "y" : 166, "z" : 1,  "border" : "eldorado/town-screen/buildings-border/TOCSMAG1.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSMAG1.bmp" },
-				"mageGuild2":     { "animation" : "eldorado/town-screen/buildings/TBCSMAG2.def", "x" : 706, "y" : 135, "z" : 1,  "border" : "eldorado/town-screen/buildings-border/TOCSMAG2.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSMAG2.bmp" },
-				"mageGuild3":     { "animation" : "eldorado/town-screen/buildings/TBCSMAG3.def", "x" : 704, "y" : 107, "z" : 1,  "border" : "eldorado/town-screen/buildings-border/TOCSM301.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSM301.bmp" },
-				"mageGuild4":     { "animation" : "eldorado/town-screen/buildings/TBCSMAG4.def", "x" : 704, "y" : 76,  "z" : 1,  "border" : "eldorado/town-screen/buildings-border/TOCSM401.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSM401.bmp" },
-				"tavern":         { "animation" : "eldorado/town-screen/buildings/TBCSTVRN.def", "x" : 0,   "y" : 230, "z" : 1,  "border" : "eldorado/town-screen/buildings-border/TOCSTAV1.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSTAV1.bmp" },
-				"fort":           { "animation" : "eldorado/town-screen/buildings/TBCSCSTL.def", "x" : 595, "y" : 66,            "border" : "eldorado/town-screen/buildings-border/TOCSCAS1.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSCAS1.bmp" },
-				"citadel":        { "animation" : "eldorado/town-screen/buildings/TBCSCAS2.def", "x" : 478, "y" : 66, "z" : -2,  "border" : "eldorado/town-screen/buildings-border/TOCSCAS2.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSCAS2.bmp" },
-				"castle":         { "animation" : "eldorado/town-screen/buildings/TBCSCAS3.def", "x" : 478, "y" : 37, "z" : -2,  "border" : "eldorado/town-screen/buildings-border/TOCSCAS3.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSCAS3.bmp" },
-				"villageHall":    { "animation" : "eldorado/town-screen/buildings/TBCSHALL.def", "x" : 0,   "y" : 209,           "border" : "eldorado/town-screen/buildings-border/TOCSH101.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSH101.bmp" },
-				"townHall":       { "animation" : "eldorado/town-screen/buildings/TBCSHAL2.def", "x" : 0,   "y" : 176,           "border" : "eldorado/town-screen/buildings-border/TOCSH201.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSH201.bmp" },
-				"cityHall":       { "animation" : "eldorado/town-screen/buildings/TBCSHAL3.def", "x" : 0,   "y" : 164,           "border" : "eldorado/town-screen/buildings-border/TOCSH301.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSH301.bmp" },
-				"capitol":        { "animation" : "eldorado/town-screen/buildings/TBCSHAL4.def", "x" : 0,   "y" : 154,           "border" : "eldorado/town-screen/buildings-border/TOCSH401.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSH401.bmp" },
-				"marketplace":    { "animation" : "eldorado/town-screen/buildings/TBCSMARK.def", "x" : 413, "y" : 264,           "border" : "eldorado/town-screen/buildings-border/TOCSMRK1.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSMRK1.bmp" },
-				"resourceSilo":   { "animation" : "eldorado/town-screen/buildings/TBCSSILO.def", "x" : 488, "y" : 228,           "border" : "eldorado/town-screen/buildings-border/TOCSMRK2.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSMRK2.bmp" },
-				"blacksmith":     { "animation" : "eldorado/town-screen/buildings/TBCSBLAK.def", "x" : 213, "y" : 251,           "border" : "eldorado/town-screen/buildings-border/TOCSBLAK.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSBLAK.bmp" },
-				"special1":       { "animation" : "eldorado/town-screen/buildings/TBCSSPEC.def", "x" : 564, "y" : 130,           "border" : "eldorado/town-screen/buildings-border/TOCSLT01.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSLT01.bmp" },
-				"horde1":         { "animation" : "eldorado/town-screen/buildings/TBCSHRD1.def", "x" : 43,  "y" : 53,  "z" : -1, "border" : "eldorado/town-screen/buildings-border/TOCSGR2H.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSGR2H.bmp", "hidden" : true, "builds" : "horde1" },
-				"horde1Upgr":     { "animation" : "eldorado/town-screen/buildings/TBCSHRD2.def", "x" : 43,  "y" : 53,  "z" : -1, "border" : "eldorado/town-screen/buildings-border/TOCSGR2H.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSGR2H.bmp", "hidden" : true, "builds" : "horde1" },
-				"special2":       { "animation" : "eldorado/town-screen/buildings/TBCSEXT0.def", "x" : 384, "y" : 205, "z" : -2, "border" : "eldorado/town-screen/buildings-border/TOCSCAVM.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSCAVM.bmp" },
-				"special3":       { "animation" : "eldorado/town-screen/buildings/TBCSEXT5.def", "x" : 485, "y" : 277, "z" :  1, "border" : "eldorado/town-screen/buildings-border/TOCSPLA5.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSPLA5.bmp" },
-				"special4":       { "animation" : "eldorado/town-screen/buildings/TBCSEXT1.def", "x" : 0,   "y" : 198, "z" :  1, "border" : "eldorado/town-screen/buildings-border/TOCSTAV2.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSTAV2.bmp" },
-				"special5":       { "animation" : "eldorado/town-screen/buildings/TBCSEXT3.def", "x" : 400, "y" : 27, "z" :   1, "border" : "eldorado/town-screen/buildings-border/TOCSPLA3.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSPLA3.bmp" },
-				"special6":       { "animation" : "eldorado/town-screen/buildings/TBCSEXT4.def", "x" : 515, "y" : 25,            "border" : "eldorado/town-screen/buildings-border/TOCSPLA4.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSPLA4.bmp" },
-				"grail":          { "animation" : "eldorado/town-screen/buildings/TBCSHOLY.def", "x" : 403, "y" : 0,  "z" : -1,  "border" : "eldorado/town-screen/buildings-border/TOCSHOLY.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSHOLY.bmp" },
-				"dwellingLvl1":   { "animation" : "eldorado/town-screen/buildings/TBCSDW_0.def", "x" : 304, "y" : 92,            "border" : "eldorado/town-screen/buildings-border/TOCSPIK1.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSPIK1.bmp" },
-				"dwellingLvl2":   { "animation" : "eldorado/town-screen/buildings/TBCSDW_1.def", "x" : 360, "y" : 130,           "border" : "eldorado/town-screen/buildings-border/TOCSCRS1.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSCRS1.bmp" },
-				"dwellingLvl3":   { "animation" : "eldorado/town-screen/buildings/TBCSDW_2.def", "x" : 43,  "y" : 53,  "z" : -1, "border" : "eldorado/town-screen/buildings-border/TOCSGR2N.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSGR2N.bmp" },
-				"dwellingLvl4":   { "animation" : "eldorado/town-screen/buildings/TBCSDW_3.def", "x" : 176, "y" : 101,           "border" : "eldorado/town-screen/buildings-border/TOCSSWD1.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSSWD1.bmp" },
-				"dwellingLvl5":   { "animation" : "eldorado/town-screen/buildings/TBCSDW_4.def", "x" : 570, "y" : 211, "z" : 1,  "border" : "eldorado/town-screen/buildings-border/TOCSMON1.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSMON1.bmp" },
-				"dwellingLvl6":   { "animation" : "eldorado/town-screen/buildings/TBCSDW_5.def", "x" : 174, "y" : 210, "z" : -1, "border" : "eldorado/town-screen/buildings-border/TOCSCAV1.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSCAV1.bmp" },
-				"dwellingLvl7":   { "animation" : "eldorado/town-screen/buildings/TBCSDW_6.def", "x" : 503, "y" : 60,   "z" : -1, "border" : "eldorado/town-screen/buildings-border/TOCSPLA1.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSPLA1.bmp" },
-				"dwellingUpLvl1": { "animation" : "eldorado/town-screen/buildings/TBCSUP_0.def", "x" : 304, "y" : 65,            "border" : "eldorado/town-screen/buildings-border/TOCSPIK2.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSPIK2.bmp" },
-				"dwellingUpLvl2": { "animation" : "eldorado/town-screen/buildings/TBCSUP_1.def", "x" : 360, "y" : 115,           "border" : "eldorado/town-screen/buildings-border/TOCSCRS2.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSCRS2.bmp" },
-				"dwellingUpLvl3": { "animation" : "eldorado/town-screen/buildings/TBCSUP_2.def", "x" : 43,  "y" : 53, "z" : -2, "border" : "eldorado/town-screen/buildings-border/TOCSGR2N.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSGR2N.bmp" },
-				"dwellingUpLvl4": { "animation" : "eldorado/town-screen/buildings/TBCSUP_3.def", "x" : 176, "y" : 85,            "border" : "eldorado/town-screen/buildings-border/TOCSSWD2.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSSWD2.bmp" },
-				"dwellingUpLvl5": { "animation" : "eldorado/town-screen/buildings/TBCSUP_4.def", "x" : 570, "y" : 150, "z" : 1,  "border" : "eldorado/town-screen/buildings-border/TOCSMON2.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSMON2.bmp" },
-				"dwellingUpLvl6": { "animation" : "eldorado/town-screen/buildings/TBCSUP_5.def", "x" : 160, "y" : 210, "z" : -1, "border" : "eldorado/town-screen/buildings-border/TOCSCAV2.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSCAV2.bmp" },
-				"dwellingUpLvl7": { "animation" : "eldorado/town-screen/buildings/TBCSUP_6.def", "x" : 493, "y" : 60,   "z" : -1, "border" : "eldorado/town-screen/buildings-border/TOCSPLA2.bmp", "area" : "eldorado/town-screen/buildings-area/TZCSPLA2.bmp" }
+	"eldorado" : {
+		"town" : {
+			"structures" : {
+				"extraAnimation" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSEXT2.def",
+					"x" : 46,
+					"y" : 119
+				},
+				"mageGuild1" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSMAGE.def",
+					"x" : 707,
+					"y" : 166,
+					"z" : 1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSMAG1.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSMAG1.bmp"
+				},
+				"mageGuild2" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSMAG2.def",
+					"x" : 706,
+					"y" : 135,
+					"z" : 1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSMAG2.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSMAG2.bmp"
+				},
+				"mageGuild3" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSMAG3.def",
+					"x" : 704,
+					"y" : 107,
+					"z" : 1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSM301.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSM301.bmp"
+				},
+				"mageGuild4" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSMAG4.def",
+					"x" : 704,
+					"y" : 76,
+					"z" : 1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSM401.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSM401.bmp"
+				},
+				"tavern" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSTVRN.def",
+					"x" : 0,
+					"y" : 230,
+					"z" : 1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSTAV1.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSTAV1.bmp"
+				},
+				"fort" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSCSTL.def",
+					"x" : 595,
+					"y" : 66,
+					"border" : "eldorado/town-screen/buildings-border/TOCSCAS1.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSCAS1.bmp"
+				},
+				"citadel" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSCAS2.def",
+					"x" : 478,
+					"y" : 66,
+					"z" : -2,
+					"border" : "eldorado/town-screen/buildings-border/TOCSCAS2.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSCAS2.bmp"
+				},
+				"castle" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSCAS3.def",
+					"x" : 478,
+					"y" : 37,
+					"z" : -2,
+					"border" : "eldorado/town-screen/buildings-border/TOCSCAS3.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSCAS3.bmp"
+				},
+				"villageHall" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSHALL.def",
+					"x" : 0,
+					"y" : 209,
+					"border" : "eldorado/town-screen/buildings-border/TOCSH101.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSH101.bmp"
+				},
+				"townHall" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSHAL2.def",
+					"x" : 0,
+					"y" : 176,
+					"border" : "eldorado/town-screen/buildings-border/TOCSH201.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSH201.bmp"
+				},
+				"cityHall" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSHAL3.def",
+					"x" : 0,
+					"y" : 164,
+					"border" : "eldorado/town-screen/buildings-border/TOCSH301.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSH301.bmp"
+				},
+				"capitol" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSHAL4.def",
+					"x" : 0,
+					"y" : 154,
+					"border" : "eldorado/town-screen/buildings-border/TOCSH401.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSH401.bmp"
+				},
+				"marketplace" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSMARK.def",
+					"x" : 413,
+					"y" : 264,
+					"border" : "eldorado/town-screen/buildings-border/TOCSMRK1.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSMRK1.bmp"
+				},
+				"resourceSilo" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSSILO.def",
+					"x" : 488,
+					"y" : 228,
+					"border" : "eldorado/town-screen/buildings-border/TOCSMRK2.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSMRK2.bmp"
+				},
+				"blacksmith" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSBLAK.def",
+					"x" : 213,
+					"y" : 251,
+					"border" : "eldorado/town-screen/buildings-border/TOCSBLAK.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSBLAK.bmp"
+				},
+				"special1" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSSPEC.def",
+					"x" : 564,
+					"y" : 130,
+					"border" : "eldorado/town-screen/buildings-border/TOCSLT01.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSLT01.bmp"
+				},
+				"horde1" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSHRD1.def",
+					"x" : 43,
+					"y" : 53,
+					"z" : -1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSGR2H.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSGR2H.bmp",
+					"hidden" : true,
+					"builds" : "horde1"
+				},
+				"horde1Upgr" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSHRD2.def",
+					"x" : 43,
+					"y" : 53,
+					"z" : -1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSGR2H.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSGR2H.bmp",
+					"hidden" : true,
+					"builds" : "horde1"
+				},
+				"special2" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSEXT0.def",
+					"x" : 384,
+					"y" : 205,
+					"z" : -2,
+					"border" : "eldorado/town-screen/buildings-border/TOCSCAVM.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSCAVM.bmp"
+				},
+				"special3" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSEXT5.def",
+					"x" : 485,
+					"y" : 277,
+					"z" : 1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSPLA5.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSPLA5.bmp"
+				},
+				"special4" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSEXT1.def",
+					"x" : 0,
+					"y" : 198,
+					"z" : 1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSTAV2.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSTAV2.bmp"
+				},
+				"special5" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSEXT3.def",
+					"x" : 400,
+					"y" : 27,
+					"z" : 1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSPLA3.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSPLA3.bmp"
+				},
+				"special6" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSEXT4.def",
+					"x" : 515,
+					"y" : 25,
+					"border" : "eldorado/town-screen/buildings-border/TOCSPLA4.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSPLA4.bmp"
+				},
+				"grail" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSHOLY.def",
+					"x" : 403,
+					"y" : 0,
+					"z" : -1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSHOLY.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSHOLY.bmp"
+				},
+				"dwellingLvl1" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSDW_0.def",
+					"x" : 304,
+					"y" : 92,
+					"border" : "eldorado/town-screen/buildings-border/TOCSPIK1.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSPIK1.bmp"
+				},
+				"dwellingLvl2" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSDW_1.def",
+					"x" : 360,
+					"y" : 130,
+					"border" : "eldorado/town-screen/buildings-border/TOCSCRS1.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSCRS1.bmp"
+				},
+				"dwellingLvl3" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSDW_2.def",
+					"x" : 43,
+					"y" : 53,
+					"z" : -1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSGR2N.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSGR2N.bmp"
+				},
+				"dwellingLvl4" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSDW_3.def",
+					"x" : 176,
+					"y" : 101,
+					"border" : "eldorado/town-screen/buildings-border/TOCSSWD1.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSSWD1.bmp"
+				},
+				"dwellingLvl5" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSDW_4.def",
+					"x" : 570,
+					"y" : 211,
+					"z" : 1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSMON1.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSMON1.bmp"
+				},
+				"dwellingLvl6" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSDW_5.def",
+					"x" : 174,
+					"y" : 210,
+					"z" : -1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSCAV1.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSCAV1.bmp"
+				},
+				"dwellingLvl7" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSDW_6.def",
+					"x" : 503,
+					"y" : 60,
+					"z" : -1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSPLA1.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSPLA1.bmp"
+				},
+				"dwellingUpLvl1" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSUP_0.def",
+					"x" : 304,
+					"y" : 65,
+					"border" : "eldorado/town-screen/buildings-border/TOCSPIK2.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSPIK2.bmp"
+				},
+				"dwellingUpLvl2" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSUP_1.def",
+					"x" : 360,
+					"y" : 115,
+					"border" : "eldorado/town-screen/buildings-border/TOCSCRS2.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSCRS2.bmp"
+				},
+				"dwellingUpLvl3" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSUP_2.def",
+					"x" : 43,
+					"y" : 53,
+					"z" : -2,
+					"border" : "eldorado/town-screen/buildings-border/TOCSGR2N.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSGR2N.bmp"
+				},
+				"dwellingUpLvl4" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSUP_3.def",
+					"x" : 176,
+					"y" : 85,
+					"border" : "eldorado/town-screen/buildings-border/TOCSSWD2.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSSWD2.bmp"
+				},
+				"dwellingUpLvl5" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSUP_4.def",
+					"x" : 570,
+					"y" : 150,
+					"z" : 1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSMON2.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSMON2.bmp"
+				},
+				"dwellingUpLvl6" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSUP_5.def",
+					"x" : 160,
+					"y" : 210,
+					"z" : -1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSCAV2.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSCAV2.bmp"
+				},
+				"dwellingUpLvl7" : {
+					"animation" : "eldorado/town-screen/buildings/TBCSUP_6.def",
+					"x" : 493,
+					"y" : 60,
+					"z" : -1,
+					"border" : "eldorado/town-screen/buildings-border/TOCSPLA2.bmp",
+					"area" : "eldorado/town-screen/buildings-area/TZCSPLA2.bmp"
+				}
 			}
 		}
 	}

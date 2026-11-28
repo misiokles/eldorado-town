@@ -1,63 +1,51 @@
 {
-	"ffnixwarriorgoldcmd" : 
-	{
-		"abilities" :
-		{
-			"shield" :
-			{
-			   "subtype" : "damageTypeAll",
-			   "type" : "GENERAL_DAMAGE_REDUCTION",
-			   "val" : 20
+	"ffnixwarriorgoldcmd" : {
+		"abilities" : {
+			"shield" : {
+				"subtype" : "damageTypeAll",
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"val" : 20
 			},
-			"castsAmount" :
-			{
+			"castsAmount" : {
 				"type" : "CASTS",
 				"val" : 1
 			},
-			"enchant" :
-			{
+			"enchant" : {
 				"type" : "CREATURE_ENCHANT_POWER",
 				"val" : 1
 			},
-			"spellpower" :
-			{
+			"spellpower" : {
 				"type" : "CREATURE_SPELL_POWER",
 				"val" : 100
 			},
-			"canCast" :
-			{
+			"canCast" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.haste",
 				"val" : 2
 			}
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 20,
-			"min" : 10 
+			"min" : 10
 		},
 		"aiValue" : 156,
 		"attack" : 5,
-		"cost" :
-		{
-		   "gold" : 150
+		"cost" : {
+			"gold" : 150
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 12,
 			"min" : 6
 		},
 		"defense" : 5,
 		"faction" : "eldorado",
 		"fightValue" : 130,
-		"graphics" :
-        {
+		"graphics" : {
 			"animation" : "eldorado/creatures/battle/nixwarriorgold.def",
-			"animationTime" :
-			{
-				  "attack" : 1,
-				  "idle" : 10,
-				  "walk" : 1
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
 			"iconLarge" : "eldorado/creatures/iconsBig/nixwarriorgold.png",
 			"iconSmall" : "eldorado/creatures/iconsSmall/nixwarriorgold.png",
@@ -70,14 +58,12 @@
 		"level" : 4,
 		"doubleWide" : false,
 		"special" : true,
-		"hasDoubleWeek": false,
-		"name" :
-		{
+		"hasDoubleWeek" : false,
+		"name" : {
 			"plural" : "Nix Warrior Golds",
 			"singular" : "Nix Warrior Gold"
 		},
-		"sound" :
-        {
+		"sound" : {
 			"attack" : "eldorado/nix/attack.wav",
 			"defend" : "eldorado/nix/defend.wav",
 			"killed" : "eldorado/nix/kill.wav",
@@ -85,76 +71,168 @@
 			"wince" : "eldorado/nix/wince.wav"
 		},
 		"speed" : 4,
-		"stackExperience" :
-        [
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.attack"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-			},	
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.defence"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMax"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMin"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 2, 2, 2, 2, 3 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "FEARFUL",
 					"valueType" : "AT_MOST",
-					"val" : 0},
-				"values" : [ false, false, false, false, true, true, true, true, true, true ]
+					"val" : 0
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" : 
-				{
+				"bonus" : {
 					"type" : "MAGIC_RESISTANCE"
 				},
-				"values" : [ 0, 0, 0, 0, 0, 10, 20, 30, 40, 50 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
 			},
 			{
-				"bonus" : { "subtype" : "damageTypeAll", "type" : "GENERAL_DAMAGE_REDUCTION" },
-				"values" : [ 4, 4, 8, 8, 12, 12, 16, 16, 20, 20 ]
+				"bonus" : {
+					"subtype" : "damageTypeAll",
+					"type" : "GENERAL_DAMAGE_REDUCTION"
+				},
+				"values" : [
+					4,
+					4,
+					8,
+					8,
+					12,
+					12,
+					16,
+					16,
+					20,
+					20
+				]
 			}
 		]
-
 	}
-
 }

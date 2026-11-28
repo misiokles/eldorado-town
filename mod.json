@@ -1,25 +1,38 @@
 {
 	"name" : "Eldorado",
 	"description" : "Eldorado Town",
-	"author": "Planetavril and kdmcser",
+	"author" : "Planetavril and kdmcser",
 	"version" : "0.8",
-	"contact": "",
+	"contact" : "",
 	"modType" : "Town",
-	"changelog" :
-    {
+	"changelog" : {
 		"0.8" : [
 			"VCMI 1.8 JSON migration: Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
 			"Migrated Fear and Fearless to FEARFUL (10% fear aura and AT_MOST 0 immunity).",
 			"Updated bonus propagators: PLAYER_PROPAGATOR -> PLAYER."
 		],
-		"Test" : ["Initial release"],
-		"0.2" : ["Update for vcmi-1.4"],
-		"0.3" : ["Rebalanced"],
-		"0.4" : ["Graphics fix"],
-		"0.5" : ["Special building fix, change some creatures ability"],
-		"0.6" : ["Update for vcmi-1.6"],
-		"0.7" : ["Some fixes"]
-    },
+		"Test" : [
+			"Initial release"
+		],
+		"0.2" : [
+			"Update for vcmi-1.4"
+		],
+		"0.3" : [
+			"Rebalanced"
+		],
+		"0.4" : [
+			"Graphics fix"
+		],
+		"0.5" : [
+			"Special building fix, change some creatures ability"
+		],
+		"0.6" : [
+			"Update for vcmi-1.6"
+		],
+		"0.7" : [
+			"Some fixes"
+		]
+	},
 	"chinese" : {
 		"name" : "黄金城",
 		"description" : "新城镇黄金城",
@@ -27,16 +40,14 @@
 			"translation/eldorado/chinese.json"
 		]
 	},
-	"factions" :
-	[
+	"factions" : [
 		"config/eldorado/town/buildings.json",
 		"config/eldorado/town/faction.json",
 		"config/eldorado/town/puzzle.json",
 		"config/eldorado/town/siege.json",
 		"config/eldorado/town/structures.json"
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/eldorado/creatures/cerbery.json",
 		"config/eldorado/creatures/cerberygold.json",
 		"config/eldorado/creatures/faeriegolddragon.json",
@@ -56,18 +67,15 @@
 		"config/eldorado/creatures/yellowpegasus.json",
 		"config/eldorado/creatures/goldcannon.json"
 	],
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/eldorado/classes/goldmen.json",
 		"config/eldorado/classes/goldwoman.json"
 	],
-       
-	"artifacts" :
-	[
+
+	"artifacts" : [
 		"config/eldorado/artifact/goldcannonArt.json"
 	],
-	"heroes" :
-	[
+	"heroes" : [
 		"config/eldorado/heroes/Aesir.json",
 		"config/eldorado/heroes/Argor.json",
 		"config/eldorado/heroes/Aspides.json",
@@ -84,15 +92,12 @@
 		"config/eldorado/heroes/Tatiana.json",
 		"config/eldorado/heroes/Thanatos.json",
 		"config/eldorado/heroes/Valentine.json"
-    ],
-	"objects" :
-	[
-        "config/eldorado/dwellings/dwellings.json",
+	],
+	"objects" : [
+		"config/eldorado/dwellings/dwellings.json",
 		"config/eldorado/banks/thrones.json"
 	],
-	"spells" :
-	[
+	"spells" : [
 		"config/eldorado/spells/moat.json"
 	]
 }
-

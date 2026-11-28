@@ -1,19 +1,15 @@
 {
-	"fficequeen" :
-	{
-		"name" :
-		{
+	"fficequeen" : {
+		"name" : {
 			"singular" : "Ice Queen",
 			"plural" : "Ice Queens"
 		},
 		"level" : 5,
-        "faction" : "eldorado",
-		"upgrades" :
-        [
-            "ffmichelle"
-        ],
-		"cost" :
-		{
+		"faction" : "eldorado",
+		"upgrades" : [
+			"ffmichelle"
+		],
+		"cost" : {
 			"gold" : 550
 		},
 		"fightValue" : 780,
@@ -23,13 +19,11 @@
 		"defense" : 10,
 		"hitPoints" : 45,
 		"speed" : 8,
-		"damage" :
-		{
+		"damage" : {
 			"min" : 8,
 			"max" : 12
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"min" : 10,
 			"max" : 15
 		},
@@ -56,102 +50,176 @@
 				"type" : "MAGIC_RESISTANCE",
 				"val" : 10
 			},
-			"snow" :
-			{
+			"snow" : {
 				"type" : "NO_TERRAIN_PENALTY",
 				"subtype" : "terrain.snow"
 			},
-			"flying" :
-			{
-				"type" : "FLYING",
+			"flying" : {
+				"type" : "FLYING"
 			}
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "eldorado/creatures/battle/icequeen.def",
 			"map" : "eldorado/creatures/map/icequeen.def",
 			"iconSmall" : "eldorado/creatures/iconsSmall/icequeen.png",
 			"iconLarge" : "eldorado/creatures/iconsBig/icequeen.png",
-			"timeBetweenFidgets" : 1.00,
-			"animationTime" :
-			{
-				"walk" : 1.00,
-				"idle" : 10.00,
-				"attack" : 1.00
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"idle" : 10.0,
+				"attack" : 1.0
 			}
 		},
-		"sound" :
-		{
-			"attack": "ZELTATTK.wav",
-			"defend": "ZELTDFND.wav",
-			"killed": "ZELTKILL.wav",
-			"move": "ZELTMOVE.wav",
-			"shoot": "ZELTSHOT.wav",
-			"wince": "ZELTWNCE.wav"
+		"sound" : {
+			"attack" : "ZELTATTK.wav",
+			"defend" : "ZELTDFND.wav",
+			"killed" : "ZELTKILL.wav",
+			"move" : "ZELTMOVE.wav",
+			"shoot" : "ZELTSHOT.wav",
+			"wince" : "ZELTWNCE.wav"
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.attack"
 				},
-				"values" : [ 1, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
-			},	
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.defence"
 				},
-				"values" : [ 1, 2, 3, 3, 4, 4, 6, 6, 7, 8 ]
+				"values" : [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMax"
 				},
-				"values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 7 ]
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMin"
 				},
-				"values" : [ 0, 1, 2, 3, 3, 4, 5, 6, 6, 7 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 1 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "SPELL_DAMAGE_REDUCTION",
 					"subtype" : "spellSchool.any"
 				},
-				"values" : [ 3, 6, 9, 12, 15, 21, 24, 27, 30, 33 ]
+				"values" : [
+					3,
+					6,
+					9,
+					12,
+					15,
+					21,
+					24,
+					27,
+					30,
+					33
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "HP_REGENERATION"
 				},
-				"values" : [ 0, 0, 0, 0, 50, 50, 50, 50, 50, 50 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					50,
+					50,
+					50,
+					50,
+					50,
+					50
+				]
 			}
 		]
 	}

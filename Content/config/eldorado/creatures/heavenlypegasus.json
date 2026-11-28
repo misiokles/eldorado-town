@@ -1,47 +1,37 @@
 {
-	"ffheavenlypegasus":
-	{
-		"name" :
-		{
+	"ffheavenlypegasus" : {
+		"name" : {
 			"plural" : "Teal Pegasi",
 			"singular" : "Teal Pegasus"
 		},
-		"advMapAmount" :
-		{
-
+		"advMapAmount" : {
 			"max" : 15,
 			"min" : 10
 		},
 		"faction" : "eldorado",
-		"upgrades" :
-		[
+		"upgrades" : [
 			"yellowpegasus"
-		]
-,
+		],
 		"aiValue" : 125,
 		"attack" : 5,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 175
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 4,
 			"min" : 2
 		},
 		"defense" : 5,
 		"fightValue" : 135,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "eldorado/creatures/battle/heavenlypegasus.def",
 			"map" : "eldorado/creatures/map/heavenlypegasus.def",
 			"iconSmall" : "eldorado/creatures/iconsSmall/heavenlypegasus.bmp",
 			"iconLarge" : "eldorado/creatures/iconsBig/heavenlypegasus.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
-				"walk" : 1.20,
-				"idle" : 10.00,
+			"animationTime" : {
+				"walk" : 1.2,
+				"idle" : 10.0,
 				"attack" : 1
 			}
 		},
@@ -49,91 +39,175 @@
 		"hitPoints" : 15,
 		"level" : 2,
 		"doubleWide" : true,
-		"sound" :
-		{
-			"attack": "APEGATTK.wav",
-			"defend": "APEGDFND.wav",
-			"killed": "APEGKILL.wav",
-			"move": "APEGMOVE.wav",
-			"wince": "APEGWNCE.wav"
+		"sound" : {
+			"attack" : "APEGATTK.wav",
+			"defend" : "APEGDFND.wav",
+			"killed" : "APEGKILL.wav",
+			"move" : "APEGMOVE.wav",
+			"wince" : "APEGWNCE.wav"
 		},
 		"speed" : 10,
-		"abilities":
-		{
-			"increaseManaCost" :
-			{
+		"abilities" : {
+			"increaseManaCost" : {
 				"type" : "CHANGES_SPELL_COST_FOR_ENEMY",
 				"val" : 2
 			},
-			"flying" : 
-			{
+			"flying" : {
 				"type" : "FLYING"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.attack"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 2, 3, 3, 3, 4 ]
-			},	
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.defence"
 				},
-				"values" : [ 1, 1, 1, 2, 2, 3, 3, 3, 4, 4 ]
+				"values" : [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMax"
 				},
-				"values" : [ 0, 1, 1, 1, 2, 2, 2, 3, 3, 4 ]
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMin"
 				},
-				"values" : [ 0, 0, 1, 1, 1, 2, 2, 3, 3, 3 ]
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "addInfo": {"spell": "spell.fortune", "massive": false}},
-				"values" : [ 0, 0, 0, 1, 1, 1, 2, 2, 2, 2 ]
+				"bonus" : {
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "spell.fortune",
+						"massive" : false
+					}
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "spell.curse",
-					"addInfo" : [ 1, 2 ]
+					"addInfo" : [
+						1,
+						2
+					]
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			}
 		]
 	}
 }
-

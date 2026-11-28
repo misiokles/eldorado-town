@@ -1,25 +1,33 @@
 {
-	"gmThanatos" :
-	{
+	"gmThanatos" : {
 		"class" : "goldmen",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "eldorado/heroes/thanatos/spec-small.bmp",
 			"specialtyLarge" : "eldorado/heroes/thanatos/spec-large.bmp",
 			"large" : "eldorado/heroes/thanatos/portrait-large.bmp",
 			"small" : "eldorado/heroes/thanatos/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "ffnymphgirl", "min" : 20, "max" : 30 },
-			{ "creature" : "ffheavenlypegasus", "min" :  4, "max" :  7 },
-			{ "creature" : "plcerberus", "min" :  3, "max" :  4 }
+		"army" : [
+			{
+				"creature" : "ffnymphgirl",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "ffheavenlypegasus",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plcerberus",
+				"min" : 3,
+				"max" : 4
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "earthMagic"
@@ -27,25 +35,22 @@
 			{
 				"level" : "basic",
 				"skill" : "pathfinding"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Thanatos",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Infernal Satanists}\r\n\r\nIncreases Speed of any Infernal Satanists by 1 and their Attack and Defense skills by 5% for every 6 levels (rounded up)",
 				"tooltip" : "Creature Bonus: Infernal Satanists",
 				"name" : "Infernal Satanists"
 			}
 		},
-		"spellbook" :
-		[
-		       "viewEarth"
+		"spellbook" : [
+			"viewEarth"
 		],
 		"specialty" : {
 			"creature" : "ffinfernalsatanist"
-		}		
+		}
 	}
 }

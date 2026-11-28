@@ -1,13 +1,10 @@
 {
-	"ffcerberygold":
-	{
-		"name" :
-		{
+	"ffcerberygold" : {
+		"name" : {
 			"plural" : "Cerbery Golds",
 			"singular" : "Cerbery Gold"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 12,
 			"min" : 10
 		},
@@ -15,10 +12,9 @@
 		"level" : 3,
 		"attack" : 9,
 		"defense" : 8,
-		"damage" :
-		{
-			 "min" : 6,
-			 "max" : 6
+		"damage" : {
+			"min" : 6,
+			"max" : 6
 		},
 		"growth" : 7,
 		"horde" : 4,
@@ -26,159 +22,256 @@
 		"speed" : 12,
 		"fightValue" : 340,
 		"aiValue" : 350,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 300
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "eldorado/creatures/battle/cerberygold.def",
 			"map" : "eldorado/creatures/map/cerberygold.def",
 			"iconSmall" : "eldorado/creatures/iconsSmall/cerberygold.bmp",
 			"iconLarge" : "eldorado/creatures/iconsBig/cerberygold.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			}
-		},	
-		"sound" :
-		{
-			"attack": "DWRFATTK.wav",
-			"defend": "DWRFDFND.wav",
-			"killed": "DWRFKILL.wav",
-			"move": "DWRFMOVE.wav",
-			"wince": "DWRFWNCE.wav"
 		},
-		"abilities":
-		{
-			"dragon" : 
-			{
+		"sound" : {
+			"attack" : "DWRFATTK.wav",
+			"defend" : "DWRFDFND.wav",
+			"killed" : "DWRFKILL.wav",
+			"move" : "DWRFMOVE.wav",
+			"wince" : "DWRFWNCE.wav"
+		},
+		"abilities" : {
+			"dragon" : {
 				"type" : "DRAGON_NATURE"
 			},
-			"flying" :
-			{
+			"flying" : {
 				"type" : "FLYING"
 			},
-			"reduceDefence" :
-			{
+			"reduceDefence" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.acidBreath",
 				"val" : 100
 			},
-			"magicResistance":
-			{	
+			"magicResistance" : {
 				"type" : "MAGIC_RESISTANCE",
-				"val": 60					
+				"val" : 60
 			},
-			"fearless" :
-            {
+			"fearless" : {
 				"type" : "FEARFUL",
 				"valueType" : "AT_MOST",
 				"val" : 0
 			},
-			"twohexattackbreath" :
-			{
+			"twohexattackbreath" : {
 				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
-			"FEAR" :
-			{
+			"FEAR" : {
 				"type" : "FEARFUL",
 				"val" : 10,
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]},
-			"noRetaliation" :
-			{
+				"limiters" : [
+					"OPPOSITE_SIDE",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LIVING"
+					}
+				]
+			},
+			"noRetaliation" : {
 				"type" : "BLOCKS_RETALIATION"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-
 				},
-				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-
-				},
-				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMax"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMin"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
-
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "ADDITIONAL_RETALIATION"
 				},
-				"values" : [ 0, 0, 0, 0, 1, 1, 1, 2, 2, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "addInfo": {"spell": "spell.protectFire", "massive": false}},
-				"values" : [ 0, 0, 1, 1, 1, 1, 1, 2, 2, 2 ]
+				"bonus" : {
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "spell.protectFire",
+						"massive" : false
+					}
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "HATE",
 					"subtype" : "creature.royalGriffin"
 				},
-				"values" : [ 0, 0, 0, 0, 0, 10, 20, 30, 40, 50 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
 			},
-			{	
-				"bonus" :
-				{
+			{
+				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "spell.disease",
-					"addInfo" : [3, 2]
+					"addInfo" : [
+						3,
+						2
+					]
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			}
 		]
 	}
 }
-
-
-

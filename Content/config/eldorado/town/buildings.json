@@ -1,28 +1,20 @@
 {
-	"eldorado" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"eldorado" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 1",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
-					},
-					
+					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 2",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 4,
 						"mercury" : 5,
 						"ore" : 4,
@@ -31,15 +23,13 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 3",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 5,
 						"ore" : 6,
@@ -48,15 +38,13 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4" :
-				{
+				"mageGuild4" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 4",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 5,
 						"ore" : 8,
@@ -65,167 +53,159 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild3"
-				},		
-				"tavern" :
-				{
+				},
+				"tavern" : {
 					"name" : "Tavern",
 					"description" : "The Tavern increases morale for troops defending the city.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "Fort",
 					"description" : "The Fort provides your town with defensive walls.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
-					},
-					
+					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "Citadel",
 					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					},
-					
+
 					"upgrades" : "fort"
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "Castle",
 					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
 					},
-					
+
 					"upgrades" : "citadel"
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "Village Hall",
 					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
-					
+
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "Town Hall",
 					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
-					
-					"requires" : [ "allOf",["tavern"] ],
+
+					"requires" : [
+						"allOf",
+						[
+							"tavern"
+						]
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "City Hall",
 					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", ["mageGuild1"], ["marketplace"], ["blacksmith"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					],
+
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "Capitol",
 					"description" : "The Capitol earns your kingdom 4000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					
-					"requires" : ["castle"] ,
+
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "Marketplace",
 					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"name" : "Resource Silo",
 					"description" : "The Resource Silo provides you with an additional +1 gem each day.",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"produce": { "sulfur": 1 },
-					"requires" : ["marketplace"],
-					
+					"produce" : {
+						"sulfur" : 1
+					},
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "The Blacksmith provides your armies with Gold Cannons.",
 					"name" : "Blacksmith",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 1000
 					},
-					"warMachine" : "goldcannon",
-					
+					"warMachine" : "goldcannon"
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "The Cerbery Bastion increases Cerbery production by 4 per week.",
 					"name" : "Cerbery Bastion",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					
-					"upgrades" : "dwellingLvl3"	
+
+					"upgrades" : "dwellingLvl3"
 				},
-				"horde1Upgr" :
-				{
+				"horde1Upgr" : {
 					"description" : "The Upg. Cerbery Bastion increases Cerbery Gold production by 4 per week.",
 					"name" : "Upg. Cerbery Bastion",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					"requires" : ["horde1"],
-					
+					"requires" : [
+						"horde1"
+					],
+
 					"upgrades" : "dwellingUpLvl3",
 					"mode" : "auto"
 				},
-				"special1" : 
-				{
+				"special1" : {
 					"description" : "The Statue of Hero increases one attack of visiting hero.",
 					"name" : "Statue of Hero",
-					"cost" : 
-					{
-                    	"ore" : 5,
+					"cost" : {
+						"ore" : 5,
 						"gold" : 1000
 					},
 					"configuration" : {
@@ -233,19 +213,20 @@
 						"rewards" : [
 							{
 								"message" : "@core.genrltxt.584",
-								"primary" : { "attack" : 1 }
+								"primary" : {
+									"attack" : 1
+								}
 							}
 						]
 					},
-					"requires" : ["mageGuild1"],
-					
+					"requires" : [
+						"mageGuild1"
+					]
 				},
-				"special2" :
-				{
+				"special2" : {
 					"description" : "The Stables increases the land movement rate of any visiting hero.",
 					"name" : "Stables",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"gold" : 2000
 					},
@@ -255,33 +236,39 @@
 							{
 								"message" : "@core.genrltxt.580",
 								"movePoints" : 400,
-								"bonuses" : [ { "type" : "MOVEMENT", "subtype" : "heroMovementLand",  "val" : 400, "valueType" : "ADDITIVE_VALUE", "duration" : "ONE_WEEK"} ]
+								"bonuses" : [
+									{
+										"type" : "MOVEMENT",
+										"subtype" : "heroMovementLand",
+										"val" : 400,
+										"valueType" : "ADDITIVE_VALUE",
+										"duration" : "ONE_WEEK"
+									}
+								]
 							}
 						]
 					},
-					"requires" : ["dwellingLvl4"],
-					
+					"requires" : [
+						"dwellingLvl4"
+					]
 				},
-				"special3" :
-				{
+				"special3" : {
 					"description" : "The Gold Portal allow travels between Eldorado towns containing The Gold Portal. Destination town must be unoccupied.",
 					"name" : "Gold Portal",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 10000
 					},
-					"type" : "castleGate", 
-					"requires" : [ "citadel" ],
-					
+					"type" : "castleGate",
+					"requires" : [
+						"citadel"
+					]
 				},
-				"special4" : 
-				{
+				"special4" : {
 					"description" : "The Brotherhood Of The Sword, earns your kingdom 500 gold per day.",
 					"name" : "Brotherhood Of The Sword",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2500
 					},
 					"configuration" : {
@@ -289,129 +276,160 @@
 						"rewards" : [
 							{
 								"message" : "@core.genrltxt.585",
-								"primary" : { "defence" : 1 }
+								"primary" : {
+									"defence" : 1
+								}
 							}
 						]
 					},
-					"requires" : [ "tavern" ],
-					"produce": { "gold": 500 }, 
-					
+					"requires" : [
+						"tavern"
+					],
+					"produce" : {
+						"gold" : 500
+					}
 				},
-				"special5" : 
-				{
+				"special5" : {
 					"description" : "The Gold Tower, earns your kingdom 1000 gold per day.",
 					"name" : "Gold Tower",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "special4" ],
-					"produce": {"gold": 1000 }, 
-					
+					"requires" : [
+						"special4"
+					],
+					"produce" : {
+						"gold" : 1000
+					}
 				},
-				"special6" : 
-				{
+				"special6" : {
 					"description" : "The Gold Balls, earns your kingdom 1000 gold, 2 woods, 2 ores and 1 other resources per day.",
 					"name" : "Gold Ball",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 20000
 					},
-					"requires" : ["allOf", ["special5"], ["dwellingUpLvl7"]],
-					"produce": { "wood":2,"mercury":1,"ore":2,"sulfur":1,"crystal":1,"gems":1,"gold": 1000 }, 
-					
+					"requires" : [
+						"allOf",
+						[
+							"special5"
+						],
+						[
+							"dwellingUpLvl7"
+						]
+					],
+					"produce" : {
+						"wood" : 2,
+						"mercury" : 1,
+						"ore" : 2,
+						"sulfur" : 1,
+						"crystal" : 1,
+						"gems" : 1,
+						"gold" : 1000
+					}
 				},
-				"grail" :
-				{
-					"description" : "The presence of the Gold Eyes increases weekly creature generation by 50%, provides your kingdom with an additional 5000 gold each day, and increases attack, defence, spell power and knowledge of all allied heroes by +2.",	
+				"grail" : {
+					"description" : "The presence of the Gold Eyes increases weekly creature generation by 50%, provides your kingdom with an additional 5000 gold each day, and increases attack, defence, spell power and knowledge of all allied heroes by +2.",
 					"name" : "Gold Eyes",
-					
+
 					"mode" : "grail",
-					"produce": { "gold": 5000 },
-					"bonuses": 
-					[ 
+					"produce" : {
+						"gold" : 5000
+					},
+					"bonuses" : [
 						{
-							"type": "PRIMARY_SKILL",
-							"subtype" : "primarySkill.attack", 
-							"val": 2, 
-							"propagator": "PLAYER"
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.attack",
+							"val" : 2,
+							"propagator" : "PLAYER"
 						},
 						{
-							"type": "PRIMARY_SKILL",
-							"subtype" : "primarySkill.defence", 
-							"val": 2, 
-							"propagator": "PLAYER"
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.defence",
+							"val" : 2,
+							"propagator" : "PLAYER"
 						},
 						{
-							"type": "PRIMARY_SKILL",
-							"subtype" : "primarySkill.knowledge", 
-							"val": 2, 
-							"propagator": "PLAYER"
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.knowledge",
+							"val" : 2,
+							"propagator" : "PLAYER"
 						},
 						{
-							"type": "PRIMARY_SKILL",
-							"subtype" : "primarySkill.spellpower", 
-							"val": 2, 
-							"propagator": "PLAYER"
-						} 
-					] 
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.spellpower",
+							"val" : 2,
+							"propagator" : "PLAYER"
+						}
+					]
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"description" : "The Girl House allows you to recruit Nymph Girl.",
 					"name" : "Girl House",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 500,
 						"ore" : 10
 					},
-					"requires" : [ "fort" ],
-					
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "The Pegasus Tower allows you to recruit Teal Pegasi.",
 					"name" : "Pegasus Tower",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5,
-                       "wood" : 5
+						"wood" : 5
 					},
-					"requires" :["fort"] ,
-					
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "The Cerberys Tower allows you to recruit Cerberys.",
 					"name" : "Cerbery Tower",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5
 					},
-					"requires" :["allOf", ["dwellingLvl1"], ["fort"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "The Barracks allow you to recruit Helenas.",
 					"name" : "Barracks",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"ore" : 5
 					},
-					"requires" : [ "allOf", ["dwellingLvl1"], ["dwellingLvl3"],["mageGuild1"], ["fort"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"dwellingLvl3"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "The Monastery allows you to recruite Ice Queens.",
 					"name" : "Monastery",
-					
-					"cost" : 
-					{
+
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 5,
 						"ore" : 5,
@@ -420,96 +438,140 @@
 						"mercury" : 2,
 						"crystal" : 2
 					},
-					"requires" : [ "allOf",["dwellingLvl3"], ["dwellingLvl4"], ["dwellingLvl3"], ["fort"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl3"
+						],
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl3"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "The Training Grounds allows you to recruite Infernal Satanists.",
 					"name" : "Training Grounds",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 5000,
 						"wood" : 20
 					},
-					"requires" : [ "allOf", ["dwellingLvl4"], ["dwellingLvl5"], ["fort"], ["blacksmith"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl5"
+						],
+						[
+							"fort"
+						],
+						[
+							"blacksmith"
+						]
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "The Dragon Tower allows you to recruite Gigant Black Dragon.",
 					"name" : "Dragon Tower",
-					"cost" : 
-					{
+					"cost" : {
 						"ore" : 15,
 						"gold" : 15000,
 						"sulfur" : 20,
 						"wood" : 15
 					},
-					"requires" : [ "allOf",[ "dwellingLvl6" ], ["fort"], ["mageGuild2"]],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl6"
+						],
+						[
+							"fort"
+						],
+						[
+							"mageGuild2"
+						]
+					]
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "The Upg. Girl House allows you to recruite Gold Girls.",
 					"name" : "Upg. Girl House",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
-						"ore"  : 5
+						"ore" : 5
 					},
-					
-					"requires" :   ["fort"],
+
+					"requires" : [
+						"fort"
+					],
 					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingUpLvl2" :
-				{
+				"dwellingUpLvl2" : {
 					"description" : "The Upg. Pegasus Tower allows you to recruite Yellow Pegasi.",
 					"name" : "Upg. Pegasus Tower",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 1000,
 						"wood" : 5,
 						"ore" : 5
 					},
-					
-					"requires" :   ["fort"],
+
+					"requires" : [
+						"fort"
+					],
 					"upgrades" : "dwellingLvl2"
 				},
-				"dwellingUpLvl3" :
-				{
+				"dwellingUpLvl3" : {
 					"description" : "The Upg. Cerberys Tower allows you to recruite Cerbery Golds.",
 					"name" : "Upg. Cerbery Tower",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5
 					},
-					
-					"requires" :   [ "allOf", ["fort"],["dwellingUpLvl1"] ],		
+
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingUpLvl1"
+						]
+					],
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "The Upg. Barracks allows you to recruite Helenas.",
 					"name" : "Upg. Barracks",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"sulfur" : 5,
 						"ore" : 5
 					},
-					
-					"requires" :  [ "allOf", ["dwellingUpLvl3"],["mageGuild2"], ["fort"] ],
+
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl3"
+						],
+						[
+							"mageGuild2"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
-					
+				"dwellingUpLvl5" : {
 					"description" : "The Upg. Monastery allows you to recruite Michelles.",
 					"name" : "Upg. Monastery",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 2,
 						"gold" : 1000,
 						"ore" : 2,
@@ -518,36 +580,59 @@
 						"mercury" : 2,
 						"crystal" : 2
 					},
-					
-					"requires" : [ "allOf", ["dwellingLvl6"], ["fort"]],
+
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl6"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "The Upg. Training Grounds allows you to recruite Gold Satanists.",
 					"name" : "Upg. Training Grounds",
-					"cost" : 
-					{	
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 10
 					},
-					
-                                        "requires" :  [ "allOf", ["dwellingUpLvl5"],["fort"] ],
+
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl5"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "The Upg. Dragon Tower allows you to recruite Gigant BlackGold Dragons.",
 					"name" : "Upg. Dragon Tower",
-					"cost" : 
-					{
+					"cost" : {
 						"ore" : 15,
 						"gold" : 15000,
 						"sulfur" : 20,
-						 "wood" : 15
+						"wood" : 15
 					},
-					
-					"requires" :  [ "allOf", ["dwellingUpLvl4"],["mageGuild3"], ["fort"] ],
+
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl4"
+						],
+						[
+							"mageGuild3"
+						],
+						[
+							"fort"
+						]
+					],
 					"upgrades" : "dwellingLvl7"
 				}
 			}

@@ -1,25 +1,33 @@
 {
-	"gwShaina" :
-	{
+	"gwShaina" : {
 		"class" : "goldwoman",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "eldorado/heroes/shaina/spec-small.bmp",
 			"specialtyLarge" : "eldorado/heroes/shaina/spec-large.bmp",
 			"large" : "eldorado/heroes/shaina/portrait-large.bmp",
 			"small" : "eldorado/heroes/shaina/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "ffnymphgirl", "min" : 20, "max" : 30 },
-			{ "creature" : "ffheavenlypegasus", "min" :  4, "max" :  7 },
-			{ "creature" : "plcerberus", "min" :  3, "max" :  4 }
+		"army" : [
+			{
+				"creature" : "ffnymphgirl",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "ffheavenlypegasus",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plcerberus",
+				"min" : 3,
+				"max" : 4
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -29,19 +37,16 @@
 				"skill" : "sorcery"
 			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Shaina",
 			"biography" : "undetermined",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Sorcery}\r\n\r\nReceives a 5% per level bonus to Sorcery skill.",
 				"tooltip" : "Secondary Skill Bonus: Sorcery",
 				"name" : "Sorcery"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"dispel"
 		],
 		"specialty" : {
@@ -55,6 +60,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}				
+		}
 	}
 }

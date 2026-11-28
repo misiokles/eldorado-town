@@ -1,51 +1,56 @@
 {
-	"gwMirne" :
-	{
+	"gwMirne" : {
 		"class" : "goldwoman",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "eldorado/heroes/mirne/spec-small.bmp",
 			"specialtyLarge" : "eldorado/heroes/mirne/spec-large.bmp",
 			"large" : "eldorado/heroes/mirne/portrait-large.bmp",
 			"small" : "eldorado/heroes/mirne/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "fficequeen", "min" : 1, "max" : 1 },
-			{ "creature" : "fficequeen", "min" :  1, "max" :  1 },
-			{ "creature" : "fficequeen", "min" :  1, "max" :  1 }
+		"army" : [
+			{
+				"creature" : "fficequeen",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "fficequeen",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "fficequeen",
+				"min" : 1,
+				"max" : 1
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
 			},
-			{ 
+			{
 				"level" : "basic",
 				"skill" : "leadership"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Mirne",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Ice Queens}\r\n\r\nIncreases the Attack and Defence of Ice Queens for each level attained after 1th level.",
 				"tooltip" : "Creature Bonus: Ice Queens",
 				"name" : "Ice Queens"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"lightningBolt"
 		],
 		"specialty" : {
 			"creature" : "fficequeen"
-		}		
+		}
 	}
 }

@@ -1,43 +1,48 @@
 {
-	"gmHypnos" :
-	{
+	"gmHypnos" : {
 		"class" : "goldmen",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "eldorado/heroes/hypnos/spec-small.bmp",
 			"specialtyLarge" : "eldorado/heroes/hypnos/spec-large.bmp",
 			"large" : "eldorado/heroes/hypnos/portrait-large.bmp",
 			"small" : "eldorado/heroes/hypnos/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "ffnymphgirl", "min" : 20, "max" : 30 },
-			{ "creature" : "ffheavenlypegasus", "min" :  4, "max" :  7 },
-			{ "creature" : "plcerberus", "min" :  3, "max" :  4 }
+		"army" : [
+			{
+				"creature" : "ffnymphgirl",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "ffheavenlypegasus",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plcerberus",
+				"min" : 3,
+				"max" : 4
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "resistance"
 			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Hypnos",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Resistance}\r\n\r\nReceives a 5% per level bonus to Resistance skill.",
 				"tooltip" : "Secondary Skill Bonus: Resistance",
 				"name" : "Resistance"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"meteorShower"
 		],
 		"specialty" : {
@@ -50,6 +55,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}		
+		}
 	}
 }

@@ -1,25 +1,33 @@
 {
-	"gmArgor" :
-	{
+	"gmArgor" : {
 		"class" : "goldmen",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "eldorado/heroes/argor/spec-small.bmp",
 			"specialtyLarge" : "eldorado/heroes/argor/spec-large.bmp",
 			"large" : "eldorado/heroes/argor/portrait-large.bmp",
 			"small" : "eldorado/heroes/argor/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "ffnymphgirl", "min" : 20, "max" : 30 },
-			{ "creature" : "ffheavenlypegasus", "min" :  4, "max" :  7 },
-			{ "creature" : "plcerberus", "min" :  3, "max" :  4 }
+		"army" : [
+			{
+				"creature" : "ffnymphgirl",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "ffheavenlypegasus",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plcerberus",
+				"min" : 3,
+				"max" : 4
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "luck"
@@ -27,21 +35,19 @@
 			{
 				"level" : "basic",
 				"skill" : "artillery"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Argor",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{luck}\r\n\r\nReceives a 5% per level bonus to luck skill.",
 				"tooltip" : "Secondary Skill Bonus: luck",
 				"name" : "luck"
 			}
 		},
-		"specialty": //luck
-		{
+		//luck
+		"specialty" : {
 			"bonuses" : {
 				"luck" : {
 					"type" : "LUCK",
@@ -54,6 +60,3 @@
 		}
 	}
 }
-
-
-

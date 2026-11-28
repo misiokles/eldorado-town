@@ -1,25 +1,33 @@
 {
-	"gwEsmeralda" :
-	{
+	"gwEsmeralda" : {
 		"class" : "goldwoman",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "eldorado/heroes/esmeralda/spec-small.bmp",
 			"specialtyLarge" : "eldorado/heroes/esmeralda/spec-large.bmp",
 			"large" : "eldorado/heroes/esmeralda/portrait-large.bmp",
 			"small" : "eldorado/heroes/esmeralda/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "ffnymphgirl", "min" : 20, "max" : 30 },
-			{ "creature" : "ffheavenlypegasus", "min" :  4, "max" :  7 },
-			{ "creature" : "plcerberus", "min" :  3, "max" :  4 }
+		"army" : [
+			{
+				"creature" : "ffnymphgirl",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "ffheavenlypegasus",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "plcerberus",
+				"min" : 3,
+				"max" : 4
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -27,14 +35,12 @@
 			{
 				"level" : "basic",
 				"skill" : "pathfinding"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Esmeralda",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Receives a 5% per level bonus to Logistics skill percentage.",
 				"tooltip" : "",
 				"name" : "Logistics"
@@ -51,6 +57,6 @@
 					"targetSourceType" : "SECONDARY_SKILL"
 				}
 			}
-		}	
+		}
 	}
 }
