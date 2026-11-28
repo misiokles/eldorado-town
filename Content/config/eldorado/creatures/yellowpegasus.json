@@ -116,10 +116,7 @@
 			},
 			{
 				"bonus" :
-				{
-					"type" : "ENCHANTED",
-					"subtype" : "spell.fortune"
-				},
+				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "addInfo": {"spell": "spell.fortune", "massive": false}},
 				"values" : [ 0, 0, 0, 1, 1, 1, 2, 2, 2, 2 ]
 			},
 			{

@@ -15,7 +15,7 @@
 						"ore" : 5,
 						"gold" : 2000
 					},
-					"id" : 0
+					
 				},
 				"mageGuild2" :
 				{
@@ -31,7 +31,7 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					"id" : 1,
+					
 					"upgrades" : "mageGuild1"
 				},
 				"mageGuild3" :
@@ -48,7 +48,7 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					"id" : 2,
+					
 					"upgrades" : "mageGuild2"
 				},
 				"mageGuild4" :
@@ -65,7 +65,7 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					"id" : 3,
+					
 					"upgrades" : "mageGuild3"
 				},		
 				"tavern" :
@@ -77,7 +77,7 @@
 						"wood" : 5,
 						"gold" : 500
 					},
-					"id" : 5
+					
 				},
 				"fort" :
 				{
@@ -89,7 +89,7 @@
 						"ore" : 20,
 						"gold" : 5000
 					},
-					"id" : 7
+					
 				},
 				"citadel" :
 				{
@@ -100,7 +100,7 @@
 						"ore" : 5,
 						"gold" : 2500
 					},
-					"id" : 8,
+					
 					"upgrades" : "fort"
 				},
 				"castle" :
@@ -113,14 +113,14 @@
 						"ore" : 10,
 						"gold" : 5000
 					},
-					"id" : 9,
+					
 					"upgrades" : "citadel"
 				},
 				"villageHall" :
 				{
 					"name" : "Village Hall",
 					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
-					"id" : 10,
+					
 					"mode" : "auto"
 				},
 				"townHall" :
@@ -131,7 +131,7 @@
 					{
 						"gold" : 2500
 					},
-					"id" : 11,
+					
 					"requires" : [ "allOf",["tavern"] ],
 					"upgrades" : "villageHall"
 				},
@@ -144,7 +144,7 @@
 						"gold" : 5000
 					},
 					"requires" : [ "allOf", ["mageGuild1"], ["marketplace"], ["blacksmith"] ],
-					"id" : 12,
+					
 					"upgrades" : "townHall"
 				},
 				"capitol" :
@@ -155,7 +155,7 @@
 					{
 						"gold" : 10000
 					},
-					"id" : 13,
+					
 					"requires" : ["castle"] ,
 					"upgrades" : "cityHall"
 				},
@@ -168,7 +168,7 @@
 						"wood" : 5,
 						"gold" : 500
 					},
-					"id" : 14
+					
 				},
 				"resourceSilo" :
 				{
@@ -181,7 +181,7 @@
 					},
 					"produce": { "sulfur": 1 },
 					"requires" : ["marketplace"],
-					"id" : 15
+					
 				},
 				"blacksmith" :
 				{
@@ -193,7 +193,7 @@
 						"gold" : 1000
 					},
 					"warMachine" : "goldcannon",
-					"id" : 16
+					
 				},
 				"horde1" :
 				{
@@ -203,7 +203,7 @@
 					{
 						"gold" : 1000
 					},
-					"id" : 18,
+					
 					"upgrades" : "dwellingLvl3"	
 				},
 				"horde1Upgr" :
@@ -215,7 +215,7 @@
 						"gold" : 1000
 					},
 					"requires" : ["horde1"],
-					"id" : 19,
+					
 					"upgrades" : "dwellingUpLvl3",
 					"mode" : "auto"
 				},
@@ -238,7 +238,7 @@
 						]
 					},
 					"requires" : ["mageGuild1"],
-					"id" : 17
+					
 				},
 				"special2" :
 				{
@@ -260,7 +260,7 @@
 						]
 					},
 					"requires" : ["dwellingLvl4"],
-					"id" : 21
+					
 				},
 				"special3" :
 				{
@@ -274,7 +274,7 @@
 					},
 					"type" : "castleGate", 
 					"requires" : [ "citadel" ],
-					"id" : 22
+					
 				},
 				"special4" : 
 				{
@@ -295,7 +295,7 @@
 					},
 					"requires" : [ "tavern" ],
 					"produce": { "gold": 500 }, 
-					"id" : 23
+					
 				},
 				"special5" : 
 				{
@@ -307,7 +307,7 @@
 					},
 					"requires" : [ "special4" ],
 					"produce": {"gold": 1000 }, 
-					"id" : 24
+					
 				},
 				"special6" : 
 				{
@@ -319,39 +319,40 @@
 					},
 					"requires" : ["allOf", ["special5"], ["dwellingUpLvl7"]],
 					"produce": { "wood":2,"mercury":1,"ore":2,"sulfur":1,"crystal":1,"gems":1,"gold": 1000 }, 
-					"id" : 25
+					
 				},
 				"grail" :
 				{
 					"description" : "The presence of the Gold Eyes increases weekly creature generation by 50%, provides your kingdom with an additional 5000 gold each day, and increases attack, defence, spell power and knowledge of all allied heroes by +2.",	
 					"name" : "Gold Eyes",
-					"id" : 26,
+					
 					"mode" : "grail",
+					"produce": { "gold": 5000 },
 					"bonuses": 
 					[ 
 						{
 							"type": "PRIMARY_SKILL",
 							"subtype" : "primarySkill.attack", 
 							"val": 2, 
-							"propagator": "PLAYER_PROPAGATOR"
+							"propagator": "PLAYER"
 						},
 						{
 							"type": "PRIMARY_SKILL",
 							"subtype" : "primarySkill.defence", 
 							"val": 2, 
-							"propagator": "PLAYER_PROPAGATOR"
+							"propagator": "PLAYER"
 						},
 						{
 							"type": "PRIMARY_SKILL",
 							"subtype" : "primarySkill.knowledge", 
 							"val": 2, 
-							"propagator": "PLAYER_PROPAGATOR"
+							"propagator": "PLAYER"
 						},
 						{
 							"type": "PRIMARY_SKILL",
 							"subtype" : "primarySkill.spellpower", 
 							"val": 2, 
-							"propagator": "PLAYER_PROPAGATOR"
+							"propagator": "PLAYER"
 						} 
 					] 
 				},
@@ -365,7 +366,7 @@
 						"ore" : 10
 					},
 					"requires" : [ "fort" ],
-					"id" : 30
+					
 				},
 				"dwellingLvl2" :
 				{
@@ -378,7 +379,7 @@
                        "wood" : 5
 					},
 					"requires" :["fort"] ,
-					"id" : 31
+					
 				},
 				"dwellingLvl3" :
 				{
@@ -390,7 +391,7 @@
 						"ore" : 5
 					},
 					"requires" :["allOf", ["dwellingLvl1"], ["fort"] ],
-					"id" : 32
+					
 				},
 				"dwellingLvl4" :
 				{
@@ -402,7 +403,7 @@
 						"ore" : 5
 					},
 					"requires" : [ "allOf", ["dwellingLvl1"], ["dwellingLvl3"],["mageGuild1"], ["fort"] ],
-					"id" : 33
+					
 				},
 				"dwellingLvl5" :
 				{
@@ -420,7 +421,7 @@
 						"crystal" : 2
 					},
 					"requires" : [ "allOf",["dwellingLvl3"], ["dwellingLvl4"], ["dwellingLvl3"], ["fort"] ],
-					"id" : 34
+					
 				},
 				"dwellingLvl6" :
 				{
@@ -432,7 +433,7 @@
 						"wood" : 20
 					},
 					"requires" : [ "allOf", ["dwellingLvl4"], ["dwellingLvl5"], ["fort"], ["blacksmith"] ],
-					"id" : 35
+					
 				},
 				"dwellingLvl7" :
 				{
@@ -446,7 +447,7 @@
 						"wood" : 15
 					},
 					"requires" : [ "allOf",[ "dwellingLvl6" ], ["fort"], ["mageGuild2"]],
-					"id" : 36
+					
 				},
 				"dwellingUpLvl1" :
 				{
@@ -457,7 +458,7 @@
 						"gold" : 1000,
 						"ore"  : 5
 					},
-					"id" : 37,
+					
 					"requires" :   ["fort"],
 					"upgrades" : "dwellingLvl1"
 				},
@@ -471,7 +472,7 @@
 						"wood" : 5,
 						"ore" : 5
 					},
-					"id" : 38,
+					
 					"requires" :   ["fort"],
 					"upgrades" : "dwellingLvl2"
 				},
@@ -484,7 +485,7 @@
 						"gold" : 1000,
 						"ore" : 5
 					},
-					"id" : 39,
+					
 					"requires" :   [ "allOf", ["fort"],["dwellingUpLvl1"] ],		
 					"upgrades" : "dwellingLvl3"
 				},
@@ -498,7 +499,7 @@
 						"sulfur" : 5,
 						"ore" : 5
 					},
-					"id" : 40,
+					
 					"requires" :  [ "allOf", ["dwellingUpLvl3"],["mageGuild2"], ["fort"] ],
 					"upgrades" : "dwellingLvl4"
 				},
@@ -517,7 +518,7 @@
 						"mercury" : 2,
 						"crystal" : 2
 					},
-					"id" : 41,
+					
 					"requires" : [ "allOf", ["dwellingLvl6"], ["fort"]],
 					"upgrades" : "dwellingLvl5"
 				},
@@ -530,7 +531,7 @@
 						"gold" : 3000,
 						"wood" : 10
 					},
-					"id" : 42,
+					
                                         "requires" :  [ "allOf", ["dwellingUpLvl5"],["fort"] ],
 					"upgrades" : "dwellingLvl6"
 				},
@@ -545,7 +546,7 @@
 						"sulfur" : 20,
 						 "wood" : 15
 					},
-					"id" : 43,
+					
 					"requires" :  [ "allOf", ["dwellingUpLvl4"],["mageGuild3"], ["fort"] ],
 					"upgrades" : "dwellingLvl7"
 				}

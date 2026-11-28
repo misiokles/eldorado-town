@@ -2,17 +2,23 @@
 	"name" : "Eldorado",
 	"description" : "Eldorado Town",
 	"author": "Planetavril and kdmcser",
-	"version" : "0.6",
+	"version" : "0.8",
 	"contact": "",
 	"modType" : "Town",
 	"changelog" :
     {
+		"0.8" : [
+			"VCMI 1.8 JSON migration: Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated Fear and Fearless to FEARFUL (10% fear aura and AT_MOST 0 immunity).",
+			"Updated bonus propagators: PLAYER_PROPAGATOR -> PLAYER."
+		],
 		"Test" : ["Initial release"],
 		"0.2" : ["Update for vcmi-1.4"],
 		"0.3" : ["Rebalanced"],
 		"0.4" : ["Graphics fix"],
 		"0.5" : ["Special building fix, change some creatures ability"],
-		"0.6" : ["Update for vcmi-1.6"]
+		"0.6" : ["Update for vcmi-1.6"],
+		"0.7" : ["Some fixes"]
     },
 	"chinese" : {
 		"name" : "黄金城",

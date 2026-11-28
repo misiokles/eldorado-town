@@ -75,7 +75,9 @@
 			},
 			"fearless" :
             {
-				"type" : "FEARLESS",
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0
 			},
 			"twohexattackbreath" :
 			{
@@ -83,8 +85,11 @@
 			},
 			"FEAR" :
 			{
-				"type" : "FEAR"
-			},
+				"type" : "FEARFUL",
+				"val" : 10,
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]},
 			"noRetaliation" :
 			{
 				"type" : "BLOCKS_RETALIATION"
@@ -151,10 +156,7 @@
 			},
 			{
 				"bonus" :
-				{
-					"type" : "ENCHANTED",
-					"subtype" : "spell.protectFire"
-				},
+				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "addInfo": {"spell": "spell.protectFire", "massive": false}},
 				"values" : [ 0, 0, 1, 1, 1, 1, 1, 2, 2, 2 ]
 			},
 			{

@@ -140,10 +140,7 @@
 			},
 			{
 				"bonus" :
-				{
-					"type" : "ENCHANTED", 
-					"subtype" : "spell.slayer"
-				},
+				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "addInfo": {"spell": "spell.slayer", "massive": false}},
 				"values" : [ 0, 0, 0, 0, 0, 0, 1, 2, 3, 3 ]
 			}
 		]

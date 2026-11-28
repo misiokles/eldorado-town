@@ -128,17 +128,15 @@
 			},
 			{
 				"bonus" :
-				{
-					"type" : "ENCHANTED",
-					"subtype" : "spell.protectFire"
-				},
+				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "addInfo": {"spell": "spell.protectFire", "massive": false}},
 				"values" : [ 0, 0, 1, 1, 1, 1, 1, 2, 2, 2 ]
 			},
 			{
 				"bonus" :
 				{
-					"type" : "FEARLESS"
-				},
+					"type" : "FEARFUL",
+					"valueType" : "AT_MOST",
+					"val" : 0},
 				"values" : [ false, false, false, false, false, false, false, true, true, true ]
 			},
 			{
