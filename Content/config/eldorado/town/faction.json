@@ -1,7 +1,9 @@
 {
 	"eldorado" : {
 		"name" : "Eldorado",
-		"nativeTerrain" : ["subterra"],
+		"nativeTerrain" : [
+			"subterra"
+		],
 		"alignment" : "good",
 		"boat" : "boatCastle",
 		"creatureBackground" : {
