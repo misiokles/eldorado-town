@@ -36,7 +36,7 @@
 						"animation" : "eldorado/creatures/dwellings/dw2.def",
 						"mask" : [
 							"VVVVV",
-							"BBABB",
+							"VVABV",
 							"VVVVV"
 						],
 						"visitableFrom" : [
@@ -59,8 +59,8 @@
 						"animation" : "eldorado/creatures/dwellings/dw3.def",
 						"mask" : [
 							"VVVVV",
-							"VBBBV",
-							"BBAVV"
+							"VBBVV",
+							"VBAVV"
 						],
 						"visitableFrom" : [
 							"---",
@@ -111,7 +111,7 @@
 							"VVV",
 							"VVV",
 							"VBB",
-							"BBA"
+							"VBA"
 						],
 						"visitableFrom" : [
 							"---",
@@ -134,8 +134,8 @@
 						"animation" : "eldorado/creatures/dwellings/dw6.def",
 						"mask" : [
 							"VVV",
-							"BBB",
-							"BAB"
+							"VBB",
+							"VAB"
 						],
 						"visitableFrom" : [
 							"---",

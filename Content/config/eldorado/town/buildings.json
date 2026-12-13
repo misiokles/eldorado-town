@@ -290,6 +290,7 @@
 					}
 				},
 				"special5" : {
+					"id" : 200,
 					"description" : "The Gold Tower, earns your kingdom 1000 gold per day.",
 					"name" : "Gold Tower",
 					"cost" : {
@@ -303,6 +304,7 @@
 					}
 				},
 				"special6" : {
+					"id" : 201,
 					"description" : "The Gold Balls, earns your kingdom 1000 gold, 2 woods, 2 ores and 1 other resources per day.",
 					"name" : "Gold Ball",
 					"cost" : {

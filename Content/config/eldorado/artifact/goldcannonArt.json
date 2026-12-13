@@ -14,6 +14,7 @@
 		},
 		"graphics" : {
 			"image" : "eldorado/creatures/iconsSmall/artifact/goldcannon.png",
+			"scenarioBonus" : "eldorado/creatures/iconsSmall/artifact/goldcannon.png",
 			"map" : "eldorado/creatures/dwellings/goldavcnbksm.def"
 		}
 	}
